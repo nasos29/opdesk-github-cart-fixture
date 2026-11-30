@@ -2,5 +2,5 @@
 export function applyCoupon(subtotal, coupon) {
   if (!coupon) return subtotal;
   const pct = coupon.percent; // 10 means 10%
-  return subtotal - subtotal * pct;
+  return subtotal - subtotal * (pct / 100);
 }
