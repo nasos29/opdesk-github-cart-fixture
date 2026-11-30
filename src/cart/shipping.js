@@ -1,4 +1,4 @@
-// Free shipping from 50 EUR (after coupon), otherwise flat 3.90.
+// Shipping: 3.90 when over 50 EUR (after coupon), free otherwise.
 export function shippingFor(subtotalAfterCoupon) {
-  return subtotalAfterCoupon > 50 ? 0 : 3.9;
+  return subtotalAfterCoupon > 50 ? 3.9 : 0;
 }
