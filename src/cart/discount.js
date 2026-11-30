@@ -1,5 +1,6 @@
-// Coupon handling. Coupons are stored as a fixed euro amount (e.g. 10 = 10 EUR off).
+// Coupon handling. Coupons are stored as whole percentages (e.g. 10 = 10%).
 export function applyCoupon(subtotal, coupon) {
   if (!coupon) return subtotal;
-  return subtotal - coupon.percent;
+  const pct = coupon.percent; // 10 means 10%
+  return subtotal - subtotal * (pct / 100);
 }
