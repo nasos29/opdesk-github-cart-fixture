@@ -7,5 +7,5 @@ export function cartTotal(lines, coupon) {
   const subtotal = lines.reduce((s, l) => s + calculateLineTotal(l.price, l.qty), 0);
   const afterCoupon = applyCoupon(subtotal, coupon);
   const shipping = shippingFor(afterCoupon);
-  return Math.round((addVat(afterCoupon) + shipping) * 100) / 100;
+  return Math.round(addVat(afterCoupon + shipping) * 100) / 100;
 }
