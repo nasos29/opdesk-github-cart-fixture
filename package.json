@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Broken cart line total helper for OpDesk GitHub diagnosis/repair tests",
   "scripts": {
-    "test": "node test/cart.test.mjs"
+    "test": "node test/cart.test.mjs",
+    "test:giftcard": "node test/giftcard.test.mjs"
   }
 }
